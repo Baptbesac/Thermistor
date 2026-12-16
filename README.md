@@ -1,7 +1,9 @@
 # Thermistor
 
 Thermistor Library
+
 Author: Baptiste BESANCON
+
 Date: December 16 2026
 
 
