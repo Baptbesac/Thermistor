@@ -29,7 +29,7 @@ n    Number of bits in the analogue-to-digital converter
 ADC    Digital value read from the analogue input
 
 
-#Example
+CODE EXAMPLE
 
 
 #include <Arduino.h> 
